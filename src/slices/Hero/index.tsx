@@ -53,10 +53,6 @@ const Hero = ({ slice }: HeroProps): JSX.Element => {
           },
           "+=.8",
         )
-        .from(".hero-body", {
-          opacity: 0,
-          y: 10,
-        })
         .from(".hero-button", {
           opacity: 0,
           y: 10,
@@ -127,15 +123,12 @@ const Hero = ({ slice }: HeroProps): JSX.Element => {
             <div className="hero-subheading mt-12 text-5xl font-semibold text-sky-950 lg:text-6xl">
               <PrismicRichText field={slice.primary.subheading} />
             </div>
-            <div className="hero-body text-2xl font-normal text-sky-950">
-              <PrismicRichText field={slice.primary.body} />
-            </div>
-            <Button
+            {/* <Button
               buttonLink={slice.primary.button_link}
               buttonText={slice.primary.button_text}
               hrefOverride="https://www.linkedin.com/in/theshibaprasad/"
               className="hero-button mt-12"
-            />
+            /> */}
           </div>
         </div>
 
