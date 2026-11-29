@@ -12,12 +12,12 @@ export default function Footer({}: Props) {
         <p className="mt-4 text-center text-base md:text-lg">
           Made with <span aria-hidden className="inline-block animate-breath">♥</span> by {""}
           <a
-            href="https://github.com/theshibaprasad/"
+            href="www.linkedin.com/in/kausik-saha-fsd"
             target="_blank"
             rel="noopener noreferrer"
             className="font-semibold underline decoration-[#FE6334]/50 underline-offset-4 hover:no-underline"
           >
-            Shiba Prasad
+             Kausik Saha
           </a>
         </p>
         <div className="absolute right-24 top-0 size-28 origin-center -translate-y-14 md:size-48 md:-translate-y-28">
